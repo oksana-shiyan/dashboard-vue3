@@ -1,0 +1,435 @@
+.q-field {
+	.q-field__append {
+		font-size: 16px;
+	}
+
+	&.q-field--dense {
+		.q-field__append + .q-field__append {
+			padding-left: 10px;
+		}
+	}
+
+	&.q-select {
+		.q-field__label {
+			color: $input-placeholder-color;
+			transition: opacity 0.3s;
+		}
+
+		&.q-field--float {
+			.q-field__label {
+				transform: none;
+				opacity: 0;
+			}
+		}
+
+		&.q-field--auto-height.q-field--dense.q-field--labeled {
+			.q-field__control-container {
+				padding-top: 0;
+			}
+		}
+
+		&.q-field--filled {
+			&.q-field--focused {
+				.q-field__control {
+					border-radius: 0;
+				}
+			}
+		}
+	}
+
+	&--filled {
+		&.q-field--highlighted {
+			.q-field__control {
+				&:before {
+					background-color: $input-active-background-color;
+					border-color: $input-active-border-color;
+				}
+
+				&:after {
+					content: none;
+				}
+			}
+		}
+
+		&.q-field--error {
+			.q-field__control {
+				&:before {
+					background-color: $input-error-background-color;
+					border-bottom-color: $input-error-border-color;
+				}
+			}
+		}
+
+		&.q-field--dense {
+			.q-field__control {
+				height: $input-height;
+				min-height: $input-height;
+			}
+		}
+
+		.q-field__control {
+			padding: 0 $input-padding-x;
+			background-color: $input-background-color;
+			border-radius: $input-border-radius;
+			border-bottom: $input-border-width solid $input-border-color;
+
+			&:before {
+				background-color: $input-hover-background-color;
+				border-bottom: $input-border-width solid $input-hover-border-color;
+			}
+
+			&:before,
+			&:after {
+				bottom: -$input-border-width;
+			}
+		}
+
+		.q-field__bottom {
+			padding: 5px 2px 0;
+			font-size: $input-error-text-font-size;
+			color: $negative;
+		}
+
+		.q-field__native,
+		.q-field__prefix,
+		.q-field__suffix,
+		.q-field__input,
+		.q-field__label {
+			font-weight: 300;
+		}
+
+		.q-field__native {
+			padding: $input-padding-y 0;
+
+			&.q-placeholder {
+				@include placeholder {
+					color: $input-placeholder-color;
+					transition: opacity 0.3s;
+				};
+
+				&:focus {
+					@include placeholder {
+						opacity: 0;
+					};
+				}
+			}
+		}
+	}
+}
+
+// textarea
+.q-textarea {
+	position: relative;
+
+	&:after {
+		@include borderArrow(10, 10, $grey-5, br);
+
+		content: '';
+		position: absolute;
+		bottom: 0;
+		right: 0;
+		z-index: 5;
+		display: block;
+		pointer-events: none;
+	}
+
+	.q-field__control-container {
+		padding: 0;
+	}
+
+	.q-field__control {
+		padding: 0;
+	}
+
+	.q-field__native {
+		padding: $input-padding;
+		min-height: 80px;
+		height: 80px;
+	}
+}
+
+// select dropdown
+.q-menu {
+	@include customScrollbar(4px, $white, $primary);
+
+	.q-item {
+		&.q-item--dense {
+			padding: 6px 16px;
+			font-size: 14px;
+			color: $grey-2;
+		}
+
+		&__section {
+			position: relative;
+		}
+	}
+}
+
+body.desktop {
+	.q-manual-focusable--focused {
+		> .q-focus-helper {
+			opacity: 1;
+			background-color: $blue-10;
+		}
+	}
+}
+
+// datepicker
+.q-date {
+	width: 260px;
+	min-width: 260px;
+	box-shadow: none;
+
+	&__main {
+		display: block;
+	}
+
+	&__view {
+		padding: 16px 4px;
+		min-height: auto;
+		height: auto;
+		transition: none;
+
+		> .full-width:first-child {
+			padding-bottom: 10px;
+
+			.q-btn {
+				font-size: 14px;
+			}
+		}
+	}
+
+	&__calendar-weekdays {
+		height: auto;
+
+		> div {
+			opacity: 1;
+			font-size: 12px;
+			line-height: 1;
+			font-weight: 400;
+			color: $grey-5;
+		}
+	}
+
+	&__navigation {
+		height: auto;
+		padding-bottom: 10px;
+
+		.q-btn {
+			&.q-btn--rectangle {
+				font-size: 14px;
+			}
+		}
+	}
+
+	&__calendar-days {
+		> div {
+			height: auto !important;
+		}
+	}
+
+	&__calendar-days-container {
+		height: auto;
+		min-height: auto;
+		padding-bottom: 1px;
+	}
+
+	&__calendar-item {
+		@include responsiveRatio(1, 1);
+
+		position: relative;
+		padding: 0;
+
+		&.q-date__calendar-item--fill {
+			visibility: visible;
+			font-size: 12px;
+			font-weight: 300 !important;
+			color: $grey-5;
+		}
+
+		> div {
+			@include absoluteCover;
+			@include flexCenter;
+		}
+
+		button {
+			@include absoluteCover;
+
+			min-height: auto;
+			line-height: 1;
+			border-radius: 2px;
+			font-size: 12px;
+			font-weight: 300 !important;
+			color: $secondary;
+
+			&.bg-primary {
+				font-weight: 400 !important;
+			}
+		}
+	}
+}
+
+// timepicker
+.q-time {
+	width: 260px;
+	min-width: 260px;
+	box-shadow: none;
+}
+
+// checkbox
+.q-checkbox {
+	&:hover {
+		.q-checkbox__bg {
+			background-color: $checkbox-hover-background-color !important;
+			border-color: $checkbox-hover-border-color !important;
+		}
+	}
+
+	&.q-checkbox--dense {
+		.q-checkbox__bg {
+			top: 0;
+			left: 0;
+			width: 100%;
+			height: 100%;
+		}
+	}
+
+	&__inner {
+		font-size: 32px;
+
+		&:before {
+			content: none !important;
+		}
+	}
+
+	&__bg {
+		border-color: $checkbox-border-color !important;
+		background-color: $checkbox-background-color !important;
+		border-radius: 2px;
+		border-width: 1px;
+		transition: border-color 0.3s, background-color 0.3s;
+	}
+
+	&__svg {
+		top: 50% !important;
+		left: 50% !important;
+		right: auto !important;
+		bottom: auto !important;
+		transform: translate(-50%, -50%);
+		width: 70% !important;
+		height: 70% !important;
+		z-index: 10;
+		color: $primary;
+	}
+
+	&__indet {
+		display: none;
+	}
+
+	&__label {
+		font-size: $checkbox-label-font-size;
+	}
+}
+
+// radio
+.q-radio {
+	&:hover {
+		.q-radio__bg {
+			background-color: $radio-hover-background-color !important;
+			border-color: $radio-hover-border-color !important;
+		}
+	}
+
+	&.q-radio--dense {
+		.q-radio__bg {
+			top: 0;
+			left: 0;
+			width: 100%;
+			height: 100%;
+		}
+	}
+
+	&__inner {
+		font-size: 32px;
+
+		&:before {
+			content: none !important;
+		}
+	}
+
+	&__bg {
+		border: 1px solid $radio-border-color;
+		background-color: $radio-background-color;
+		border-radius: 50%;
+		transition: border-color 0.3s, background-color 0.3s;
+
+		> path {
+			&:first-child {
+				display: none;
+			}
+		}
+	}
+
+	&__svg {
+		top: 50% !important;
+		left: 50% !important;
+		right: auto !important;
+		bottom: auto !important;
+		transform: translate(-50%, -50%);
+		width: 70% !important;
+		height: 70% !important;
+		z-index: 10;
+		color: $primary;
+	}
+
+	&__check {
+		fill: $primary !important;
+	}
+
+	&__label {
+		font-size: $radio-label-font-size;
+	}
+}
+
+// toggle
+.q-toggle {
+	color: $grey-6;
+
+	&__inner {
+		&.q-toggle__inner--truthy {
+			color: $positive;
+		}
+	}
+
+	&.q-toggle--dense {
+		.q-toggle__inner {
+			padding: 0 !important;
+		}
+
+		.q-toggle__track {
+			height: calc(0.5em + 2px);
+			width: calc(100% + 2px);
+			border-radius: 50rem;
+			margin-top: -1px;
+			margin-left: -1px;
+			opacity: 1;
+		}
+
+		.q-toggle__thumb {
+			&:before {
+				content: none !important;
+			}
+
+			&:after {
+				box-shadow: none;
+				background-color: $white;
+			}
+
+			.q-icon {
+				font-size: 0.2em;
+				color: $grey-6;
+				opacity: 1;
+			}
+		}
+	}
+}

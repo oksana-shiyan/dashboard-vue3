@@ -1,0 +1,25 @@
+.q-pagination {
+	.q-btn {
+		font-size: 14px;
+		line-height: 1;
+		font-weight: 300;
+		min-width: 1.8571428571em !important;
+		min-height: 1.8571428571em !important;
+
+		&:not(.q-btn--round) {
+			border-radius: 0;
+		}
+
+		&[class*="bg-"] {
+			background-color: $blue-10 !important;
+			color: $primary !important;
+			font-weight: 600;
+		}
+
+		&__content {
+			i {
+				font-size: 1.1em;
+			}
+		}
+	}
+}

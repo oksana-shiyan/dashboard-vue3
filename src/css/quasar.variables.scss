@@ -1,0 +1,153 @@
+// Quasar SCSS (& Sass) Variables
+
+// COLORS
+$blue :      #3A4BD2;
+$blue-1 :    #0416AC;
+$blue-2 :    #2032BC;
+$blue-3 :    #3A4BD2;
+$blue-4 :    #616FDB;
+$blue-5 :    #8993E4;
+$blue-6 :    #B0B7ED;
+$blue-7 :    #C8CDF2;
+$blue-8 :    #D8DBF6;
+$blue-9 :    #EBEDFA;
+$blue-10 :   #F5F6FD;
+
+$grey-1 :    #10161E;
+$grey-2 :    #2E343D;
+$grey-3 :    #575D67;
+$grey-4 :    #797E85;
+$grey-5 :    #A1A4A8;
+$grey-6 :    #C9CBCE;
+$grey-7 :    #E6E8EB;
+$grey-8 :    #EFF1F4;
+$grey-9 :    #F7F9FC;
+$grey-10 :   #FFFFFF;
+
+$red :       #F3284A;
+$red-1 :     #F3284A;
+$red-2 :     #FAA9B7;
+$red-3 :     #FEF0F2;
+
+$orange :    #FD8853;
+$orange-1 :  #FD8853;
+$orange-2 :  #FECFBA;
+$orange-3 :  #FFEEE7;
+
+$yellow :    #F5E339;
+$yellow-1 :  #F5E339;
+$yellow-2 :  #FBF4B0;
+$yellow-3 :  #FEFBE1;
+
+$green :     #1EB260;
+$green-1 :   #1EB260;
+$green-2 :   #A5E0BF;
+$green-3 :   #EFFAF4;
+
+$light-blue :   #2AD7F1;
+$light-blue-1 : #2AD7F1;
+$light-blue-2 : #AAEFF9;
+$light-blue-3 : #EAFBFE;
+
+$white     : #FFFFFF;
+
+$primary   : $blue;
+$secondary : $grey-1;
+$accent    : #9C27B0;
+
+$dark      : $grey-1;
+$dark-page : #121212;
+
+$positive  : $green;
+$negative  : $red;
+$info      : $light-blue;
+$warning   : $yellow;
+
+// GRID
+$space-base   : 16px !default;
+$space-x-base : $space-base !default;
+$space-y-base : $space-base !default;
+
+$breakpoint-xs: 575px !default;
+$breakpoint-sm: 767px !default;
+$breakpoint-md: 991px !default;
+$breakpoint-lg: 1199px !default;
+
+// TYPOGRAPHY
+@import url('https://fonts.googleapis.com/css2?family=Geologica:wght@300;400;500&display=swap');
+
+$body-font-size   : 16px !default;
+$body-line-height : 1.375 !default;
+$body-color       : $grey-1 !default;
+
+$typography-font-family: 'Geologica', system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", "Noto Sans", "Liberation Sans", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji" !default;
+
+$h1: (size: 1.625rem, line-height: 2.125rem, letter-spacing: 0, weight: 400) !default;
+$h2: (size: 1.375rem, line-height: 1.75rem, letter-spacing: 0, weight: 400) !default;
+$h3: (size: 1.25rem, line-height: 1.625rem, letter-spacing: 0, weight: 400) !default;
+$h4: (size: 1.125rem, line-height: 1.5rem, letter-spacing: 0, weight: 400) !default;
+$h5: (size: 1rem, line-height: 1.25rem, letter-spacing: 0, weight: 400) !default;
+$h6: (size: 0.875rem, line-height: 1.125rem, letter-spacing: 0, weight: 400) !default;
+
+$body1:     (size: 0.875rem,     line-height: 1.25rem,   letter-spacing: 0,  weight: 300) !default;
+$body2:     (size: 0.75rem,  line-height: 1.125rem,  letter-spacing: 0,  weight: 300) !default;
+
+// BUTTONS
+$button-border-radius           : 2px !default;
+$button-padding                 : 0.5em 1.5em !default;
+$button-sm-padding              : 0.25em 1em !default;
+$button-font-size               : 16px !default;
+$button-line-height             : 1.5em !default;
+$button-font-weight             : 400 !default;
+$button-shadow                  : none !default;
+$button-shadow-active           : none !default;
+
+// FORMS
+$input-font-size                : 14px !default;
+$input-text-color               : $secondary !default;
+$input-height                   : 40px !default;
+$input-padding-x                : 16px !default;
+$input-padding-y                : 10px !default;
+$input-padding                  : $input-padding-y $input-padding-x !default;
+$input-border-radius            : 2px !default;
+$input-background-color         : $grey-8 !default;
+$input-border-width             : 1px !default;
+$input-border-color             : $grey-5 !default;
+$input-placeholder-color        : $grey-3 !default;
+
+$input-hover-background-color   : $input-background-color !default;
+$input-hover-border-color       : $primary !default;
+
+$input-active-background-color  : $blue-9 !default;
+$input-active-border-color      : $input-hover-border-color !default;
+
+$input-error-background-color   : $red-3 !default;
+$input-error-border-color       : $negative !default;
+$input-error-text-font-size     : 12px !default;
+$input-error-text-color         : $negative !default;
+
+// checkbox
+$checkbox-label-font-size       : $input-font-size !default;
+$checkbox-border-color          : $input-border-color !default;
+$checkbox-background-color      : $input-background-color !default;
+
+$checkbox-hover-background-color: $input-background-color !default;
+$checkbox-hover-border-color    : $primary !default;
+
+// radio
+$radio-label-font-size          : $input-font-size !default;
+$radio-border-color             : $input-border-color !default;
+$radio-background-color         : $input-background-color !default;
+
+$radio-hover-background-color   : $input-background-color !default;
+$radio-hover-border-color       : $primary !default;
+
+// select dropdown
+$menu-background                : $white !default;
+$menu-box-shadow                : 0px 8px 32px 0px rgba($grey-1, 0.12) !default;
+
+// TABLE
+$table-border-radius            : 2px !default;
+$table-border-color             : $grey-6 !default;
+$table-hover-background         : $blue-10 !default;
+$table-selected-background      : rgba(0, 0, 0, .06) !default;
