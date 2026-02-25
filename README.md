@@ -1,4 +1,4 @@
-# test Dashboard (linkbox-dashboard-3)
+# Test Dashboard (test-dashboard-3)
 
 test Dashboard
 

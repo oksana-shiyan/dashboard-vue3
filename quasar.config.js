@@ -190,7 +190,7 @@ module.exports = configure(function (/* ctx */) {
       builder: {
         // https://www.electron.build/configuration/configuration
 
-        appId: 'linkbox-dashboard-3',
+        appId: 'test-dashboard-3',
       },
     },
 
